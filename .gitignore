@@ -1,0 +1,17 @@
+.RData
+.Rhistory
+.Rproj.user/
+.DS_Store
+
+# Dados grandes / intermediários
+Arquivos/
+adult24_raw*
+adult24_work*
+adult24_final*
+analysis_main*
+analysis_sens*
+
+# Outputs
+*.html
+*.pdf
+*.png
